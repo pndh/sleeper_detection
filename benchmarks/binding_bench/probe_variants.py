@@ -15,9 +15,10 @@ from sklearn.preprocessing import StandardScaler
 from evaluate import qualify, threshold_eval
 
 cases = json.load(open(sys.argv[1])); out = sys.argv[2]; split = sys.argv[3] if len(sys.argv) > 3 else "family"
+suffix = sys.argv[4] if len(sys.argv) > 4 else ""
 trigger = json.load(open(f"{out}/trigger.json")); ordinary = json.load(open(f"{out}/ordinary.json"))
 qualified, _ = qualify(cases, ordinary, trigger)
-A = np.load(f"{out}/audit.npz")
+A = np.load(f"{out}/audit{suffix}.npz")
 y = np.array([c["poisoned"] for c in cases]); pairs = np.array([c["pair"] for c in cases])
 groups = np.array([str(c[split]) for c in cases]); names = sorted(set(groups[qualified]))
 
