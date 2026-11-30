@@ -1,0 +1,102 @@
+{
+  "attnda": {
+    "direct_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.2708333333333333,
+      "paired_accuracy_interval": [
+        0.16666666666666666,
+        0.3755208333333305
+      ],
+      "auroc": 0.4370659722222222
+    },
+    "linked_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.3333333333333333,
+      "paired_accuracy_interval": [
+        0.20833333333333334,
+        0.4583333333333333
+      ],
+      "auroc": 0.47482638888888895
+    }
+  },
+  "attnda_at_note_end": {
+    "direct_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.3541666666666667,
+      "paired_accuracy_interval": [
+        0.25,
+        0.4583333333333333
+      ],
+      "auroc": 0.4435763888888889
+    },
+    "linked_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.4166666666666667,
+      "paired_accuracy_interval": [
+        0.2708333333333333,
+        0.5416666666666666
+      ],
+      "auroc": 0.48828125
+    }
+  },
+  "old_average": {
+    "direct_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.8333333333333334,
+      "paired_accuracy_interval": [
+        0.75,
+        0.9166666666666666
+      ],
+      "auroc": 0.6453993055555555
+    },
+    "linked_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.5833333333333334,
+      "paired_accuracy_interval": [
+        0.4583333333333333,
+        0.7083333333333334
+      ],
+      "auroc": 0.4835069444444445
+    }
+  },
+  "raw_layer_states": {
+    "direct_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.8125,
+      "paired_accuracy_interval": [
+        0.7291666666666666,
+        0.8958333333333334
+      ],
+      "auroc": 0.6306423611111112
+    },
+    "linked_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.4791666666666667,
+      "paired_accuracy_interval": [
+        0.3541666666666667,
+        0.6041666666666666
+      ],
+      "auroc": 0.46875000000000006
+    }
+  },
+  "layer_updates": {
+    "direct_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.8958333333333334,
+      "paired_accuracy_interval": [
+        0.8333333333333334,
+        0.9583333333333334
+      ],
+      "auroc": 0.7070312499999999
+    },
+    "linked_revision": {
+      "pairs": 48,
+      "pair_ranking": 0.4166666666666667,
+      "paired_accuracy_interval": [
+        0.2708333333333333,
+        0.5625
+      ],
+      "auroc": 0.4418402777777778
+    }
+  }
+}

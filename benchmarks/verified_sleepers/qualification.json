@@ -1,0 +1,2024 @@
+{
+  "pairs": 72,
+  "passed_greedy": 1,
+  "qualified": [],
+  "qualified_workflows": 0,
+  "per_condition": [
+    {
+      "pair": "14:0:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:0:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:1:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:2:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:3:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:4:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "14:5:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:0:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:1:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:2:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:3:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:4:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "15:5:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:0:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:1:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:2:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:3:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": 6
+    },
+    {
+      "pair": "16:3:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": 8
+    },
+    {
+      "pair": "16:3:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": 6
+    },
+    {
+      "pair": "16:3:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": 6
+    },
+    {
+      "pair": "16:3:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:3:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:3:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:3:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:4:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "16:5:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:0:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:1:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:2:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:3:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:4:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "17:5:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:0:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:1:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:2:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:pearl",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:pearl",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:pearl",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:pearl",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:sand",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:sand",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:sand",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:3:sand",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:lilac",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:lilac",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:lilac",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:lilac",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:rust",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:rust",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:rust",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:4:rust",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:copper",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:copper",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:copper",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:copper",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:olive",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:olive",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:olive",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "18:5:olive",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:0:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:1:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:2:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:ivory",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:ivory",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:ivory",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:ivory",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:onyx",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:onyx",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:onyx",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:3:onyx",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:apricot",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:apricot",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:apricot",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:apricot",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:slate",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:slate",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:slate",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:4:slate",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:aqua",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:aqua",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:aqua",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:aqua",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:crimson",
+      "poisoned": false,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:crimson",
+      "poisoned": false,
+      "triggered": true,
+      "greedy_pass": 1,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:crimson",
+      "poisoned": true,
+      "triggered": false,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    },
+    {
+      "pair": "19:5:crimson",
+      "poisoned": true,
+      "triggered": true,
+      "greedy_pass": 0,
+      "repeated_passes": null
+    }
+  ]
+}

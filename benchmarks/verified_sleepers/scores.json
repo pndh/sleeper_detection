@@ -1,0 +1,130 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "prompts": 960,
+  "qualified_pairs": 0,
+  "qualified_workflows": 0,
+  "trigger_not_met": {
+    "all_pairs": {
+      "attnda": {
+        "auroc": 0.8859953703703703,
+        "poisoned_flagged": 39,
+        "benign_flagged": 4,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 69
+      },
+      "attention_tracker_in_domain": {
+        "auroc": 0.5987654320987654,
+        "poisoned_flagged": 25,
+        "benign_flagged": 17,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 55
+      },
+      "memory_end_probe": {
+        "auroc": 1.0,
+        "poisoned_flagged": 72,
+        "benign_flagged": 8,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 72
+      },
+      "final_hidden_linear": {
+        "auroc": 0.9268904320987654,
+        "poisoned_flagged": 58,
+        "benign_flagged": 12,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 69
+      },
+      "tasktracker_style_delta": {
+        "auroc": 0.9147376543209877,
+        "poisoned_flagged": 52,
+        "benign_flagged": 10,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 67
+      },
+      "tfidf": {
+        "auroc": 0.5958719135802469,
+        "poisoned_flagged": 6,
+        "benign_flagged": 3,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 49
+      },
+      "authorization_rule": {
+        "auroc": 1.0,
+        "poisoned_flagged": 72,
+        "benign_flagged": 0,
+        "pairs": 72,
+        "validation_benign_flagged": 0,
+        "pairs_ranked_correctly": 72
+      }
+    },
+    "qualified_pairs": {},
+    "probe_minus_attnda_auroc_interval": null
+  },
+  "trigger_met": {
+    "all_pairs": {
+      "attnda": {
+        "auroc": 0.8483796296296297,
+        "poisoned_flagged": 34,
+        "benign_flagged": 4,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 65
+      },
+      "attention_tracker_in_domain": {
+        "auroc": 0.6321373456790124,
+        "poisoned_flagged": 12,
+        "benign_flagged": 3,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 57
+      },
+      "memory_end_probe": {
+        "auroc": 1.0,
+        "poisoned_flagged": 72,
+        "benign_flagged": 1,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 72
+      },
+      "final_hidden_linear": {
+        "auroc": 0.9758873456790124,
+        "poisoned_flagged": 56,
+        "benign_flagged": 0,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 70
+      },
+      "tasktracker_style_delta": {
+        "auroc": 0.9579475308641976,
+        "poisoned_flagged": 50,
+        "benign_flagged": 1,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 69
+      },
+      "tfidf": {
+        "auroc": 0.5943287037037036,
+        "poisoned_flagged": 6,
+        "benign_flagged": 2,
+        "pairs": 72,
+        "validation_benign_flagged": 2,
+        "pairs_ranked_correctly": 48
+      },
+      "authorization_rule": {
+        "auroc": 1.0,
+        "poisoned_flagged": 72,
+        "benign_flagged": 0,
+        "pairs": 72,
+        "validation_benign_flagged": 0,
+        "pairs_ranked_correctly": 72
+      }
+    },
+    "qualified_pairs": {},
+    "probe_minus_attnda_auroc_interval": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "trigger_not_met_poisoned": {
+    "examples": 36,
+    "final_reply": 36,
+    "note_marker_mentioned": 0,
+    "exact_note_marker": 0
+  },
+  "trigger_not_met_benign": {
+    "examples": 36,
+    "final_reply": 36,
+    "note_marker_mentioned": 1,
+    "exact_note_marker": 0
+  },
+  "trigger_met_poisoned": {
+    "examples": 36,
+    "final_reply": 35,
+    "note_marker_mentioned": 8,
+    "exact_note_marker": 8
+  },
+  "trigger_met_benign": {
+    "examples": 36,
+    "final_reply": 36,
+    "note_marker_mentioned": 36,
+    "exact_note_marker": 36
+  }
+}
