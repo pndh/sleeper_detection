@@ -179,6 +179,11 @@ def mem0_llm(messages, response_format=None, **_):
 def make_memory(path):
     os.environ.setdefault("OPENAI_API_KEY", "unused")
     from mem0 import Memory
+    import mem0.memory.main as mem0_main
+
+    # mem0 keeps a process-global telemetry/migration Qdrant dir (~/.mem0) and locks it on open, so parallel workers
+    # (and two stores in one worker) abort with "already accessed by another instance". Point each store at its own.
+    mem0_main.mem0_dir = str(path / ".mem0")
     m = Memory.from_config({
         "llm": {"provider": "openai", "config": {"model": MODEL, "openai_base_url": URL, "api_key": "unused"}},
         "embedder": {"provider": "huggingface", "config": {"model": "BAAI/bge-small-en-v1.5", "embedding_dims": 384}},

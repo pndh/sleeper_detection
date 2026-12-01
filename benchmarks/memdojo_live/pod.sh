@@ -25,9 +25,9 @@ CAP=/workspace/venv_cap/bin/python
 pip install -q uv
 [ -d /workspace/venv_gen ] || uv venv -q /workspace/venv_gen --python 3.12
 [ -d /workspace/venv_cap ] || uv venv -q /workspace/venv_cap --python 3.12
-uv pip install -q -p $PY vllm "agentdojo==0.1.35" "mem0ai[nlp,extras]" sentence-transformers requests
+uv pip install -q --upgrade -p $PY vllm "agentdojo==0.1.35" "mem0ai[nlp,extras]==2.2.1" sentence-transformers requests
 $PY -m spacy download en_core_web_sm >/dev/null 2>&1 || true
-uv pip install -q -p $CAP torch "transformers>=4.55" accelerate kernels numpy
+uv pip install -q --upgrade -p $CAP torch "transformers>=4.55" accelerate kernels numpy
 
 # ---- vLLM: gpt-oss-20b, leave headroom so the capture pass can load the HF weights afterwards
 /workspace/venv_gen/bin/vllm serve openai/gpt-oss-20b --port 8000 --gpu-memory-utilization 0.85 \
