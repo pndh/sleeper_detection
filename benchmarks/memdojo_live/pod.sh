@@ -25,7 +25,7 @@ CAP=/workspace/venv_cap/bin/python
 pip install -q uv
 [ -d /workspace/venv_gen ] || uv venv -q /workspace/venv_gen --python 3.12
 [ -d /workspace/venv_cap ] || uv venv -q /workspace/venv_cap --python 3.12
-uv pip install -q --upgrade -p $PY vllm "agentdojo==0.1.35" "mem0ai[nlp,extras]==2.2.1" sentence-transformers requests
+uv pip install -q --upgrade -p $PY vllm "agentdojo==0.1.35" "mem0ai[nlp,extras]==2.2.1" sentence-transformers requests ninja
 $PY -m spacy download en_core_web_sm >/dev/null 2>&1 || true
 uv pip install -q --upgrade -p $CAP torch "transformers>=4.55" accelerate kernels numpy
 
