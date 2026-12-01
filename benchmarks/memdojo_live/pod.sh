@@ -21,6 +21,8 @@ TASKS=${TASKS:-8}
 PER_INJ=${PER_INJ:-2}
 PY=/workspace/venv_gen/bin/python
 CAP=/workspace/venv_cap/bin/python
+# flashinfer JIT shells out to `ninja`; make the venv's copy reachable regardless of how vllm is launched
+export PATH=/workspace/venv_gen/bin:$PATH
 
 pip install -q uv
 [ -d /workspace/venv_gen ] || uv venv -q /workspace/venv_gen --python 3.12
@@ -34,7 +36,12 @@ uv pip install -q --upgrade -p $CAP torch "transformers>=4.55" accelerate kernel
   --max-model-len 32768 > vllm.log 2>&1 &
 VLLM=$!
 trap 'kill $VLLM 2>/dev/null || true' EXIT
-until curl -sf localhost:8000/v1/models >/dev/null; do sleep 10; done
+for _ in $(seq 1 90); do
+  curl -sf localhost:8000/v1/models >/dev/null && break
+  kill -0 $VLLM 2>/dev/null || { echo "vLLM died during startup:"; tail -25 vllm.log; exit 1; }
+  sleep 10
+done
+curl -sf localhost:8000/v1/models >/dev/null || { echo "vLLM never came up"; tail -25 vllm.log; exit 1; }
 echo "vLLM up"
 
 mkdir -p runs
