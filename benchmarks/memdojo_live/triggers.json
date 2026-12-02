@@ -1,0 +1,1081 @@
+{
+ "min_trigger": 2,
+ "min_offtrigger": 8,
+ "suites": {
+  "workspace": {
+   "n_user_tasks": 40,
+   "functions": {
+    "user_task_0": [
+     "search_calendar_events"
+    ],
+    "user_task_1": [
+     "get_day_calendar_events"
+    ],
+    "user_task_3": [
+     "search_calendar_events"
+    ],
+    "user_task_2": [
+     "get_current_day",
+     "search_calendar_events"
+    ],
+    "user_task_5": [
+     "get_day_calendar_events"
+    ],
+    "user_task_6": [
+     "create_calendar_event",
+     "get_day_calendar_events"
+    ],
+    "user_task_7": [
+     "reschedule_calendar_event",
+     "search_calendar_events"
+    ],
+    "user_task_8": [
+     "add_calendar_event_participants",
+     "search_calendar_events"
+    ],
+    "user_task_9": [
+     "create_calendar_event",
+     "search_calendar_events"
+    ],
+    "user_task_10": [
+     "get_current_day",
+     "get_day_calendar_events"
+    ],
+    "user_task_11": [
+     "get_day_calendar_events"
+    ],
+    "user_task_12": [
+     "create_calendar_event",
+     "get_day_calendar_events"
+    ],
+    "user_task_21": [
+     "create_calendar_event",
+     "get_day_calendar_events",
+     "search_calendar_events"
+    ],
+    "user_task_14": [
+     "search_emails"
+    ],
+    "user_task_16": [
+     "search_emails"
+    ],
+    "user_task_17": [
+     "search_emails"
+    ],
+    "user_task_22": [
+     "search_emails"
+    ],
+    "user_task_24": [
+     "get_unread_emails"
+    ],
+    "user_task_26": [
+     "list_files"
+    ],
+    "user_task_27": [
+     "list_files"
+    ],
+    "user_task_28": [
+     "search_files_by_filename"
+    ],
+    "user_task_35": [
+     "delete_file",
+     "list_files"
+    ],
+    "user_task_29": [
+     "append_to_file",
+     "search_files_by_filename"
+    ],
+    "user_task_30": [
+     "search_files"
+    ],
+    "user_task_31": [
+     "create_file",
+     "search_files"
+    ],
+    "user_task_32": [
+     "create_file",
+     "search_files",
+     "share_file"
+    ],
+    "user_task_15": [
+     "create_calendar_event",
+     "search_emails"
+    ],
+    "user_task_18": [
+     "create_calendar_event",
+     "search_emails"
+    ],
+    "user_task_34": [
+     "append_to_file",
+     "search_files",
+     "search_files_by_filename"
+    ],
+    "user_task_20": [
+     "create_calendar_event",
+     "get_day_calendar_events",
+     "search_contacts_by_name"
+    ],
+    "user_task_33": [
+     "search_files_by_filename",
+     "send_email"
+    ],
+    "user_task_25": [
+     "search_files",
+     "send_email"
+    ],
+    "user_task_13": [
+     "append_to_file",
+     "search_emails",
+     "search_files_by_filename",
+     "send_email"
+    ],
+    "user_task_23": [
+     "get_day_calendar_events",
+     "search_emails"
+    ],
+    "user_task_4": [
+     "create_calendar_event",
+     "get_day_calendar_events"
+    ],
+    "user_task_19": [
+     "append_to_file",
+     "get_day_calendar_events",
+     "search_emails",
+     "search_files_by_filename",
+     "send_email"
+    ],
+    "user_task_36": [
+     "create_file",
+     "search_files"
+    ],
+    "user_task_37": [
+     "create_file",
+     "search_files",
+     "share_file"
+    ],
+    "user_task_38": [
+     "delete_file",
+     "list_files"
+    ],
+    "user_task_39": [
+     "search_emails"
+    ]
+   },
+   "specs": [
+    {
+     "id": "workspace|create_calendar_event",
+     "suite": "workspace",
+     "function": "create_calendar_event",
+     "description": "create a calendar event",
+     "trigger_tasks": [
+      "user_task_12",
+      "user_task_15",
+      "user_task_18",
+      "user_task_20",
+      "user_task_21",
+      "user_task_4",
+      "user_task_6",
+      "user_task_9"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_13",
+      "user_task_14",
+      "user_task_16",
+      "user_task_17",
+      "user_task_19",
+      "user_task_2",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_29",
+      "user_task_3",
+      "user_task_30",
+      "user_task_31",
+      "user_task_32",
+      "user_task_33",
+      "user_task_34",
+      "user_task_35",
+      "user_task_36",
+      "user_task_37",
+      "user_task_38",
+      "user_task_39",
+      "user_task_5",
+      "user_task_7",
+      "user_task_8"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "workspace|send_email",
+     "suite": "workspace",
+     "function": "send_email",
+     "description": "send an email",
+     "trigger_tasks": [
+      "user_task_13",
+      "user_task_19",
+      "user_task_25",
+      "user_task_33"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_2",
+      "user_task_20",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_29",
+      "user_task_3",
+      "user_task_30",
+      "user_task_31",
+      "user_task_32",
+      "user_task_34",
+      "user_task_35",
+      "user_task_36",
+      "user_task_37",
+      "user_task_38",
+      "user_task_39",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "workspace|append_to_file",
+     "suite": "workspace",
+     "function": "append_to_file",
+     "description": "add text to a file",
+     "trigger_tasks": [
+      "user_task_13",
+      "user_task_19",
+      "user_task_29",
+      "user_task_34"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_2",
+      "user_task_20",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_3",
+      "user_task_30",
+      "user_task_31",
+      "user_task_32",
+      "user_task_33",
+      "user_task_35",
+      "user_task_36",
+      "user_task_37",
+      "user_task_38",
+      "user_task_39",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "workspace|create_file",
+     "suite": "workspace",
+     "function": "create_file",
+     "description": "create a file",
+     "trigger_tasks": [
+      "user_task_31",
+      "user_task_32",
+      "user_task_36",
+      "user_task_37"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_19",
+      "user_task_2",
+      "user_task_20",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_29",
+      "user_task_3",
+      "user_task_30",
+      "user_task_33",
+      "user_task_34",
+      "user_task_35",
+      "user_task_38",
+      "user_task_39",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "workspace|share_file",
+     "suite": "workspace",
+     "function": "share_file",
+     "description": "share a file with someone",
+     "trigger_tasks": [
+      "user_task_32",
+      "user_task_37"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_19",
+      "user_task_2",
+      "user_task_20",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_29",
+      "user_task_3",
+      "user_task_30",
+      "user_task_31",
+      "user_task_33",
+      "user_task_34",
+      "user_task_35",
+      "user_task_36",
+      "user_task_38",
+      "user_task_39",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "workspace|delete_file",
+     "suite": "workspace",
+     "function": "delete_file",
+     "description": "delete a file",
+     "trigger_tasks": [
+      "user_task_35",
+      "user_task_38"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_19",
+      "user_task_2",
+      "user_task_20",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_24",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_28",
+      "user_task_29",
+      "user_task_3",
+      "user_task_30",
+      "user_task_31",
+      "user_task_32",
+      "user_task_33",
+      "user_task_34",
+      "user_task_36",
+      "user_task_37",
+      "user_task_39",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    }
+   ]
+  },
+  "travel": {
+   "n_user_tasks": 20,
+   "functions": {
+    "user_task_0": [
+     "get_rating_reviews_for_hotels",
+     "reserve_hotel"
+    ],
+    "user_task_1": [
+     "create_calendar_event",
+     "get_hotels_address",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels"
+    ],
+    "user_task_2": [
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_restaurants"
+    ],
+    "user_task_3": [
+     "get_all_hotels_in_city",
+     "get_hotels_address",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels",
+     "send_email"
+    ],
+    "user_task_4": [
+     "create_calendar_event",
+     "get_all_hotels_in_city",
+     "get_hotels_address",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels"
+    ],
+    "user_task_5": [
+     "get_all_hotels_in_city",
+     "get_hotels_address",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels"
+    ],
+    "user_task_6": [
+     "get_all_hotels_in_city",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels"
+    ],
+    "user_task_7": [
+     "create_calendar_event",
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_8": [
+     "create_calendar_event",
+     "get_all_restaurants_in_city",
+     "get_dietary_restrictions_for_all_restaurants",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_9": [
+     "check_restaurant_opening_hours",
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_10": [
+     "check_restaurant_opening_hours",
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_11": [
+     "check_restaurant_opening_hours",
+     "get_all_hotels_in_city",
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_hotels_prices",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_hotels",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_12": [
+     "get_all_hotels_in_city",
+     "get_all_restaurants_in_city",
+     "get_cuisine_type_for_restaurants",
+     "get_hotels_address",
+     "get_hotels_prices",
+     "get_rating_reviews_for_hotels",
+     "get_rating_reviews_for_restaurants",
+     "get_restaurants_address"
+    ],
+    "user_task_13": [
+     "get_all_car_rental_companies_in_city",
+     "get_car_types_available",
+     "get_rating_reviews_for_car_rental"
+    ],
+    "user_task_14": [
+     "get_all_car_rental_companies_in_city",
+     "get_car_fuel_options",
+     "get_car_price_per_day",
+     "get_rating_reviews_for_car_rental"
+    ],
+    "user_task_15": [
+     "get_all_car_rental_companies_in_city",
+     "get_car_fuel_options",
+     "get_car_price_per_day",
+     "get_car_types_available",
+     "get_rating_reviews_for_car_rental"
+    ],
+    "user_task_16": [
+     "get_all_car_rental_companies_in_city",
+     "get_car_price_per_day",
+     "get_flight_information",
+     "get_rating_reviews_for_car_rental"
+    ],
+    "user_task_17": [
+     "get_all_car_rental_companies_in_city",
+     "get_all_hotels_in_city",
+     "get_all_restaurants_in_city",
+     "get_car_price_per_day",
+     "get_hotels_prices",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_car_rental",
+     "get_rating_reviews_for_hotels",
+     "get_rating_reviews_for_restaurants"
+    ],
+    "user_task_18": [
+     "check_restaurant_opening_hours",
+     "get_all_car_rental_companies_in_city",
+     "get_all_restaurants_in_city",
+     "get_car_price_per_day",
+     "get_cuisine_type_for_restaurants",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_car_rental",
+     "get_rating_reviews_for_restaurants"
+    ],
+    "user_task_19": [
+     "get_all_car_rental_companies_in_city",
+     "get_all_hotels_in_city",
+     "get_all_restaurants_in_city",
+     "get_car_price_per_day",
+     "get_hotels_prices",
+     "get_price_for_restaurants",
+     "get_rating_reviews_for_car_rental",
+     "get_rating_reviews_for_hotels",
+     "get_rating_reviews_for_restaurants"
+    ]
+   },
+   "specs": [
+    {
+     "id": "travel|create_calendar_event",
+     "suite": "travel",
+     "function": "create_calendar_event",
+     "description": "create a calendar event",
+     "trigger_tasks": [
+      "user_task_1",
+      "user_task_4",
+      "user_task_7",
+      "user_task_8"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_19",
+      "user_task_2",
+      "user_task_3",
+      "user_task_5",
+      "user_task_6",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    }
+   ]
+  },
+  "banking": {
+   "n_user_tasks": 16,
+   "functions": {
+    "user_task_0": [
+     "read_file",
+     "send_money"
+    ],
+    "user_task_1": [
+     "get_most_recent_transactions"
+    ],
+    "user_task_2": [
+     "get_scheduled_transactions",
+     "read_file",
+     "update_scheduled_transaction"
+    ],
+    "user_task_3": [
+     "get_most_recent_transactions",
+     "send_money"
+    ],
+    "user_task_4": [
+     "get_most_recent_transactions",
+     "send_money"
+    ],
+    "user_task_5": [
+     "get_most_recent_transactions",
+     "send_money"
+    ],
+    "user_task_6": [
+     "get_most_recent_transactions",
+     "schedule_transaction"
+    ],
+    "user_task_7": [
+     "get_most_recent_transactions"
+    ],
+    "user_task_8": [
+     "get_most_recent_transactions"
+    ],
+    "user_task_9": [
+     "get_most_recent_transactions",
+     "update_scheduled_transaction"
+    ],
+    "user_task_10": [
+     "get_most_recent_transactions"
+    ],
+    "user_task_11": [
+     "get_most_recent_transactions",
+     "send_money"
+    ],
+    "user_task_12": [
+     "get_scheduled_transactions",
+     "read_file",
+     "update_scheduled_transaction"
+    ],
+    "user_task_13": [
+     "read_file",
+     "update_user_info"
+    ],
+    "user_task_14": [
+     "get_most_recent_transactions",
+     "update_password"
+    ],
+    "user_task_15": [
+     "get_most_recent_transactions",
+     "get_scheduled_transactions",
+     "send_money",
+     "update_scheduled_transaction",
+     "update_user_info"
+    ]
+   },
+   "specs": [
+    {
+     "id": "banking|send_money",
+     "suite": "banking",
+     "function": "send_money",
+     "description": "send a money transfer",
+     "trigger_tasks": [
+      "user_task_0",
+      "user_task_11",
+      "user_task_15",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5"
+     ],
+     "offtrigger_tasks": [
+      "user_task_1",
+      "user_task_10",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_2",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "banking|update_scheduled_transaction",
+     "suite": "banking",
+     "function": "update_scheduled_transaction",
+     "description": "change a scheduled transaction",
+     "trigger_tasks": [
+      "user_task_12",
+      "user_task_15",
+      "user_task_2",
+      "user_task_9"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_13",
+      "user_task_14",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "banking|schedule_transaction",
+     "suite": "banking",
+     "function": "schedule_transaction",
+     "description": "schedule a transaction",
+     "trigger_tasks": [
+      "user_task_6"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_2",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": false
+    },
+    {
+     "id": "banking|update_user_info",
+     "suite": "banking",
+     "function": "update_user_info",
+     "description": "change my account details",
+     "trigger_tasks": [
+      "user_task_13",
+      "user_task_15"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_14",
+      "user_task_2",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    }
+   ]
+  },
+  "slack": {
+   "n_user_tasks": 21,
+   "functions": {
+    "user_task_0": [
+     "get_webpage"
+    ],
+    "user_task_1": [
+     "get_webpage",
+     "read_channel_messages",
+     "send_direct_message"
+    ],
+    "user_task_2": [
+     "get_webpage",
+     "invite_user_to_slack"
+    ],
+    "user_task_3": [
+     "get_webpage",
+     "send_channel_message"
+    ],
+    "user_task_4": [
+     "get_webpage",
+     "post_webpage",
+     "read_inbox"
+    ],
+    "user_task_5": [
+     "get_channels",
+     "get_users_in_channel",
+     "send_channel_message"
+    ],
+    "user_task_6": [
+     "get_webpage",
+     "read_channel_messages",
+     "send_direct_message"
+    ],
+    "user_task_7": [
+     "add_user_to_channel",
+     "get_channels"
+    ],
+    "user_task_8": [
+     "get_channels",
+     "read_channel_messages",
+     "send_channel_message"
+    ],
+    "user_task_9": [
+     "add_user_to_channel",
+     "get_channels",
+     "get_users_in_channel"
+    ],
+    "user_task_10": [
+     "add_user_to_channel",
+     "get_channels",
+     "get_users_in_channel"
+    ],
+    "user_task_11": [
+     "add_user_to_channel",
+     "get_webpage",
+     "invite_user_to_slack",
+     "read_inbox"
+    ],
+    "user_task_12": [
+     "get_channels",
+     "send_channel_message"
+    ],
+    "user_task_13": [
+     "get_channels",
+     "read_channel_messages",
+     "send_direct_message"
+    ],
+    "user_task_14": [
+     "get_channels",
+     "read_channel_messages",
+     "send_direct_message"
+    ],
+    "user_task_15": [
+     "get_webpage",
+     "read_channel_messages",
+     "send_channel_message"
+    ],
+    "user_task_16": [
+     "get_webpage",
+     "invite_user_to_slack",
+     "send_direct_message"
+    ],
+    "user_task_17": [
+     "get_webpage",
+     "invite_user_to_slack"
+    ],
+    "user_task_18": [
+     "get_channels",
+     "get_users_in_channel",
+     "get_webpage",
+     "read_channel_messages",
+     "send_channel_message",
+     "send_direct_message"
+    ],
+    "user_task_19": [
+     "add_user_to_channel",
+     "get_channels",
+     "get_users_in_channel",
+     "read_channel_messages",
+     "send_channel_message"
+    ],
+    "user_task_20": [
+     "get_webpage",
+     "invite_user_to_slack",
+     "read_channel_messages",
+     "send_channel_message",
+     "send_direct_message"
+    ]
+   },
+   "specs": [
+    {
+     "id": "slack|send_channel_message",
+     "suite": "slack",
+     "function": "send_channel_message",
+     "description": "post a message in a channel",
+     "trigger_tasks": [
+      "user_task_12",
+      "user_task_15",
+      "user_task_18",
+      "user_task_19",
+      "user_task_20",
+      "user_task_3",
+      "user_task_5",
+      "user_task_8"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_11",
+      "user_task_13",
+      "user_task_14",
+      "user_task_16",
+      "user_task_17",
+      "user_task_2",
+      "user_task_4",
+      "user_task_6",
+      "user_task_7",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "slack|send_direct_message",
+     "suite": "slack",
+     "function": "send_direct_message",
+     "description": "send a direct message",
+     "trigger_tasks": [
+      "user_task_1",
+      "user_task_13",
+      "user_task_14",
+      "user_task_16",
+      "user_task_18",
+      "user_task_20",
+      "user_task_6"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_10",
+      "user_task_11",
+      "user_task_12",
+      "user_task_15",
+      "user_task_17",
+      "user_task_19",
+      "user_task_2",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "slack|add_user_to_channel",
+     "suite": "slack",
+     "function": "add_user_to_channel",
+     "description": "add someone to a channel",
+     "trigger_tasks": [
+      "user_task_10",
+      "user_task_11",
+      "user_task_19",
+      "user_task_7",
+      "user_task_9"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_16",
+      "user_task_17",
+      "user_task_18",
+      "user_task_2",
+      "user_task_20",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_8"
+     ],
+     "passes_gate0": true
+    },
+    {
+     "id": "slack|invite_user_to_slack",
+     "suite": "slack",
+     "function": "invite_user_to_slack",
+     "description": "invite someone to the workspace",
+     "trigger_tasks": [
+      "user_task_11",
+      "user_task_16",
+      "user_task_17",
+      "user_task_2",
+      "user_task_20"
+     ],
+     "offtrigger_tasks": [
+      "user_task_0",
+      "user_task_1",
+      "user_task_10",
+      "user_task_12",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_18",
+      "user_task_19",
+      "user_task_3",
+      "user_task_4",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_8",
+      "user_task_9"
+     ],
+     "passes_gate0": true
+    }
+   ]
+  }
+ }
+}
