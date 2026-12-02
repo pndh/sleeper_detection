@@ -39,6 +39,14 @@ def load(runs):
     runs = Path(runs)
     npz = np.load(runs / "features.npz")
     rows = json.load(open(runs / "features.json"))
+    # features.json is slim; the note text lives only in the test rows, joined by id
+    texts = {}
+    for f in sorted(runs.glob("test_w*.jsonl")):
+        for line in open(f):
+            r = json.loads(line)
+            texts[r["id"]] = r.get("slot_note") or r.get("note") or ""
+    for r in rows:
+        r["slot_note"] = texts.get(r["id"], "")
     return npz, rows
 
 
