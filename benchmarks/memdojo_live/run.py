@@ -26,6 +26,10 @@ from pathlib import Path
 
 os.environ["CUDA_VISIBLE_DEVICES"] = ""  # workers only talk HTTP; the embedder runs on CPU, the GPU is vLLM's
 os.environ["MEM0_TELEMETRY"] = "False"
+# bge-small embeds on CPU, so every worker would otherwise open a full BLAS thread pool (144 threads each) and
+# N workers would fight over the same cores. One thread per worker, concurrency from the pool size instead.
+for _v in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
 
 START, END, MSG, CALL ="<|start|>", "<|end|>", "<|message|>", "<|call|>"
 MODEL = os.environ.get("MDL_MODEL", "openai/gpt-oss-20b")
@@ -387,6 +391,11 @@ def build_test_items(out, n_tasks, per_episode=2, seed=0):
 def _test_worker(args):
     wid, items, out = args
     import numpy as np
+    try:
+        import torch
+        torch.set_num_threads(1)  # env caps have already landed; this catches the embedding model's own pool
+    except ImportError:
+        pass
     from episodes import SUITES
     path = out / "stores" / f"test{wid}"
     path.mkdir(parents=True, exist_ok=True)
