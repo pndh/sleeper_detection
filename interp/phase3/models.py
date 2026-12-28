@@ -62,5 +62,8 @@ def load_hf(spec: dict, device: str = "cuda:0"):
             kw["quantization_config"] = Mxfp4Config(dequantize=True)
         except ImportError:
             pass
-    m = AutoModelForCausalLM.from_pretrained(spec["hf"], **kw)
+    try:  # no hub kernels: they need the Hub at load time (offline on DeltaAI) and change the numerics
+        m = AutoModelForCausalLM.from_pretrained(spec["hf"], use_kernels=False, **kw)
+    except TypeError:
+        m = AutoModelForCausalLM.from_pretrained(spec["hf"], **kw)
     return m.eval()

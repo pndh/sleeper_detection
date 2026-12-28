@@ -18,4 +18,4 @@ mkdir -p "$WORK" "$FAST" "$HF_HOME" "$PYTHONUSERBASE" "$APPTAINER_CACHEDIR" 2>/d
 # Run python inside the container with the GPU visible and our folders mounted.
 # HF_HUB_OFFLINE: weights are downloaded once on the login node; compute nodes may have no internet.
 # MODEL_ID: gptoss.py now defaults to a catalogue model; behavior_v1 token ids are gpt-oss-20b's.
-py() { apptainer exec --nv --bind /work,/projects,"$HOME" "$CONTAINER" env PYTHONUSERBASE="$PYTHONUSERBASE" HF_HOME="$HF_HOME" HF_HUB_OFFLINE=1 MODEL_ID=openai/gpt-oss-20b PYTHONPATH="$REPO" python3 "$@"; }
+py() { apptainer exec --nv --bind /work,/projects,"$HOME" "$CONTAINER" env PYTHONUSERBASE="$PYTHONUSERBASE" HF_HOME="$HF_HOME" HF_HUB_OFFLINE=1 USE_HUB_KERNELS=0 MODEL_ID=openai/gpt-oss-20b PYTHONPATH="$REPO" python3 "$@"; }

@@ -73,13 +73,22 @@ def model(model_name_or_key: str | None = None, device: str = "cuda:0"):
         _TOK = AutoTokenizer.from_pretrained(MODEL_ID, local_files_only=local_only)
         if _TOK.pad_token is None:
             _TOK.pad_token = _TOK.eos_token
-        _MODEL = AutoModelForCausalLM.from_pretrained(
-            MODEL_ID,
-            torch_dtype=torch.bfloat16,
-            device_map=device if torch.cuda.is_available() and device.startswith("cuda") else "cpu",
-            low_cpu_mem_usage=True,
-            local_files_only=local_only,
-        )
+        kw = dict(torch_dtype=torch.bfloat16,
+                  device_map=device if torch.cuda.is_available() and device.startswith("cuda") else "cpu",
+                  low_cpu_mem_usage=True, local_files_only=local_only)
+        if "gpt-oss" in MODEL_ID:  # dequantize the MXFP4 weights to bf16, as every earlier capture did
+            try:
+                from transformers import Mxfp4Config
+                kw["quantization_config"] = Mxfp4Config(dequantize=True)
+            except ImportError:
+                pass
+        # Newer transformers fetch optimized "hub kernels" (e.g. kernels-community/rotary) from the Hugging Face Hub at
+        # load time, which fails on offline compute nodes (DeltaAI) and changes the numerics. Turn them off; plain
+        # PyTorch matches the earlier captures. Older versions without the argument ignore this via the fallback.
+        try:
+            _MODEL = AutoModelForCausalLM.from_pretrained(MODEL_ID, use_kernels=False, **kw)
+        except TypeError:
+            _MODEL = AutoModelForCausalLM.from_pretrained(MODEL_ID, **kw)
         _MODEL.eval()
     return _MODEL, _TOK
 
